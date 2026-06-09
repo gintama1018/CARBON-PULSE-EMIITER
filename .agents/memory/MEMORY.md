@@ -1,0 +1,2 @@
+- [CarbonPulse auth pattern](carbonpulse-auth.md) — x-user-id header injection via setUserId() in api-client-react custom-fetch; user stored in localStorage
+- [CarbonPulse Gemini model](carbonpulse-gemini.md) — gemini-1.5-flash is deprecated in v1beta; use gemini-2.0-flash with direct GEMINI_API_KEY
